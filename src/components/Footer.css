@@ -20,6 +20,13 @@
   color: var(--primary-color);
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo img {
+  max-width: 150px;
+  width: auto;
+  object-fit: contain;
 }
 
 .footer-logo .logo-main {
