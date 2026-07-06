@@ -53,8 +53,24 @@
   transition: color 0.2s;
 }
 
-.link-column a:hover {
+.social-icons a:hover {
   color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
 }
 
 .footer-bottom {

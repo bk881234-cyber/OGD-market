@@ -242,3 +242,21 @@
   color: #666;
   text-decoration: underline;
 }
+
+@media (max-width: 768px) {
+  .mypage-layout {
+    flex-direction: column;
+  }
+  .mypage-sidebar {
+    width: 100%;
+  }
+  .dashboard {
+    flex-direction: column;
+  }
+  .order-item {
+    flex-direction: column;
+  }
+  .order-status {
+    align-items: flex-start;
+  }
+}

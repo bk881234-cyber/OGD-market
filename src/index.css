@@ -47,6 +47,12 @@ button {
   padding: 0 40px;
 }
 
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
 /* 유틸리티 클래스 */
 .text-primary { color: var(--primary-color); }
 .bg-primary { background-color: var(--primary-color); color: white; }
