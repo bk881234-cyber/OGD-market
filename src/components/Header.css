@@ -1,0 +1,96 @@
+.header {
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+}
+
+.logo-main {
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.logo-sub {
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.gnb {
+  display: flex;
+  gap: 32px;
+}
+
+.gnb a,
+.gnb span.disabled {
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.gnb span.disabled {
+  color: #999;
+  cursor: not-allowed;
+  position: relative;
+  font-weight: 600;
+}
+
+.gnb span.disabled:hover::after {
+  content: 'Coming Soon';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--primary-color);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  margin-top: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  pointer-events: none;
+}
+
+.gnb a:hover {
+  color: var(--primary-color);
+}
+
+.utils {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.utils button,
+.utils a {
+  color: var(--text-main);
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.utils button:hover,
+.utils a:hover {
+  color: var(--primary-color);
+}
