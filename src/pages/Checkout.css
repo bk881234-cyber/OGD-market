@@ -116,11 +116,16 @@
 .radio-custom {
   width: 16px;
   height: 16px;
+  flex-shrink: 0;
   border-radius: 50%;
   border: 1px solid #ccc;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.method-content svg {
+  flex-shrink: 0;
 }
 
 .method-label input:checked + .method-content {
@@ -262,23 +267,38 @@
 }
 
 @media (max-width: 768px) {
+  .checkout-page {
+    padding: 32px 20px;
+  }
   .checkout-layout {
     flex-direction: column;
+    gap: 24px;
+  }
+  .checkout-form-area {
+    gap: 20px;
+  }
+  .form-section {
+    padding: 20px;
   }
   .form-grid {
     grid-template-columns: 1fr;
   }
-  .summary-card {
-    position: static;
+  .zipcode-wrap {
+    flex-wrap: wrap;
   }
-}
-
-@media (max-width: 480px) {
+  .zipcode-input {
+    width: 100% !important;
+    flex: 1 1 160px;
+  }
   .payment-methods {
     flex-direction: column;
   }
   .method-content {
     justify-content: flex-start;
     padding: 0 16px;
+  }
+  .summary-card {
+    position: static;
+    padding: 20px;
   }
 }
