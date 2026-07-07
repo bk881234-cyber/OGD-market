@@ -6,6 +6,7 @@ import Category from './pages/Category';
 import ProductDetail from './pages/ProductDetail';
 import MyPage from './pages/MyPage';
 import Checkout from './pages/Checkout';
+import NotFound from './pages/NotFound';
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           <Route path="product/:id" element={<ProductDetail />} />
           <Route path="mypage" element={<MyPage />} />
           <Route path="checkout" element={<Checkout />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>
